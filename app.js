@@ -159,6 +159,16 @@ mongoose.connect(URI)
     console.log(error);
 });
 
+// let URI = "mongodb+srv://shujon1234:shujon1234@cluster0.6iwhewc.mongodb.net/todo?retryWrites=true&w=majority";
+
+// mongoose.connect(URI)
+// .then(() => {
+//     console.log("Connection Success");
+// })
+// .catch((error) => {
+//     console.log("Connection Failed");
+//     console.log(error);
+// });
 
 
 
@@ -172,7 +182,9 @@ mongoose.connect(URI)
 
 // }
 // )
-
+app.get("/",(req,res)=>{
+    res.send("Server Running")
+})
 
 
 
