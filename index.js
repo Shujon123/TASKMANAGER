@@ -40,5 +40,5 @@ const app=require("./app");
 // for deploying heroku
 const PORT=process.env.PORT || 8080;
 app.listen(PORT,function(){
-    console.log("App run @5000")
+    console.log("App run @8080")
 })
